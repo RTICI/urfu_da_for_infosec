@@ -1,0 +1,19 @@
+# Data files (too large for GitHub; auto-downloaded by the notebook)
+data/
+*.csv
+
+# Python environments and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
